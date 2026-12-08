@@ -14,7 +14,7 @@ COLOR_MAP = {
 }
 
 def get_flight_category(icao):
-    url = f"https://aviationweather.gov/api/data/metar?ids={icao}&format=json"
+    url = f"https://aviationweather.gov/api/data/metar?ids=KMSP&format=json"
     headers = {"User-Agent": "LIFXWeatherLamp/1.0"}
     resp = requests.get(url, headers=headers, timeout=15)
     resp.raise_for_status()

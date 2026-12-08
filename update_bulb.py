@@ -4,7 +4,7 @@ import requests
 
 AIRPORT_ICAO = "KMSP"          # Your airport's 4-letter ICAO code
 BULB_LABEL = "Weather Lamp"    # Exact name of your bulb in the LIFX app
-BRIGHTNESS = 0.8               # 0.0 to 1.0 (80% brightness)
+BRIGHTNESS = 1.0               # 0.0 to 1.0 (80% brightness)
 
 COLOR_MAP = {
     "VFR":  "green",

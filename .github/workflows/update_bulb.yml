@@ -2,7 +2,7 @@ name: Update Airport Weather Bulb
 
 on:
   schedule:
-    - cron: "*/5 * * * *"     # Runs every 15 minutes
+    - cron: "3-59/5 * * * *"     # Runs every 15 minutes
   workflow_dispatch:           # Adds a manual "Run workflow" test button
 
 jobs:

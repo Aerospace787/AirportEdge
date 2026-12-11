@@ -2,7 +2,7 @@ import os
 import urllib.parse
 import requests
 
-AIRPORT_ICAO = "KSLC"          # Your airport's 4-letter ICAO code
+AIRPORT_ICAO = "KJAC"          # Your airport's 4-letter ICAO code
 BULB_LABEL = "Weather Lamp"    # Exact name in the LIFX app (case-sensitive)
 BRIGHTNESS = 1.0               # 0.0 to 1.0
 
